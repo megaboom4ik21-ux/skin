@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "customskin"
+version = "1.0.0"
+displayName = "Custom Skin (/skin)"
+description = '''
+Команда /skin открывает окно: выберите или перетащите картинку (PNG, JPG, BMP, GIF),
+и ваш скин изменится. Его увидят все игроки, у которых установлен мод.
+Работает в выживании, права оператора не нужны.
+'''
+
+[[dependencies.customskin]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.customskin]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
